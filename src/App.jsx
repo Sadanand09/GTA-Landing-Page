@@ -1,7 +1,8 @@
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/all';
+
+import NavBar from './sections/NavBar';
 import Hero from './sections/Hero';
-import Nav from './sections/Nav';
 import FirstVideo from './sections/FirstVideo';
 import Jason from './sections/Jason';
 import SecondVideo from './sections/SecondVideo';
@@ -13,23 +14,22 @@ import Outro from './sections/Outro';
 gsap.registerPlugin(ScrollTrigger);
 
 const App = () => {
-	return (
-		<main>
-			<Nav />
-			<Hero />
+  return (
+    <main>
+      <NavBar />
+      <Hero />
 
-			<FirstVideo />
-			<Jason />
+      <FirstVideo />
+      <Jason />
 
-			<SecondVideo />
-			<Lucia />
+      <SecondVideo />
+      <Lucia />
 
-			<PostCard />
-			<Final />
+      <PostCard />
+      <Final />
+      <Outro />
+    </main>
+  )
+}
 
-			<Outro />
-		</main>
-	);
-};
-
-export default App;
+export default App
